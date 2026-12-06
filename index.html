@@ -827,18 +827,18 @@
 <button type="button" class="back-to-top" id="back-to-top" aria-label="Shiver — bring me home">🐶</button>
 
 <!-- FRESH OFF THE BURNER: to feature a new piece later, swap the img, title text, the "See her" target id, and change data-piece so everyone sees it again -->
-<aside class="fresh-card" id="fresh-card" data-piece="hushdone-mementomoridone-nic3-noevildone-hamsa-maddiedone-princess-amen-butterflykiss-dev" aria-label="Newest and upcoming pieces" hidden>
+<aside class="fresh-card" id="fresh-card" data-piece="sparkdone-hushdone-mementomoridone-nic3-noevildone-hamsa-maddiedone-princess-amen-butterflykiss-dev" aria-label="Newest and upcoming pieces" hidden>
   <button type="button" class="fresh-close" id="fresh-close" aria-label="Close">×</button>
-  <img src="images/hush-final-card.webp" alt="Hush Now, Child, a finished woodburning of a mother kissing her baby's head" id="fresh-img">
+  <img src="images/spark-final-card.webp" alt="The finished Primary Design Co. woodburning, a geometric design inside a scorched ring on a round board" id="fresh-img">
   <div>
     <div class="fresh-label">🔥 Fresh off the burner</div>
-    <div class="fresh-title">Hush Now, Child 🤍</div>
-    <div class="fresh-sub">Finished, and for sale!</div>
+    <div class="fresh-title">Primary Design Co. ⚡</div>
+    <div class="fresh-sub">Finished! A studio gift for Alex.</div>
     <div class="fresh-actions">
       <button type="button" id="fresh-see">See it</button>
-      <a href="#commission" class="primary" id="fresh-order">Request if interested</a>
+      <a href="#commission" class="primary" id="fresh-order">Commission yours</a>
     </div>
-    <div class="fresh-dots" id="fresh-dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="fresh-dots" id="fresh-dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
   </div>
 </aside>
 
@@ -1197,7 +1197,6 @@
     </article>
 
     <div class="wip-subtabs" id="wipSubtabs">
-  <button class="wip-subtab-btn" data-project="spark">Primary Design Co. ⚡ — burning</button>
   <button class="wip-subtab-btn" data-project="dev">For Dev 💛</button>
   <button class="wip-subtab-btn" data-project="muse">Coming soon: For Muse 💀</button>
   <button class="wip-subtab-btn" data-project="nic">Nic 🐺</button>
@@ -1206,6 +1205,7 @@
 
     <!-- COMPLETED PROJECTS: finished commissions, start-to-finish progression -->
     <div class="wip-subtabs" id="doneSubtabs">
+  <button class="wip-subtab-btn" data-project="spark">For Alex at Primary Design Co. ⚡</button>
   <button class="wip-subtab-btn" data-project="hush">Hush Now, Child 🤍</button>
   <button class="wip-subtab-btn" data-project="mementomori">Memento Mori 💀</button>
   <button class="wip-subtab-btn" data-project="noevil">Every Dot Was a Thought 🙉🙊🙈</button>
@@ -1601,6 +1601,25 @@
   </div>
 </article>
 
+<!-- COMPLETED 12/5/26: Primary Design Co. piece for Alex — finished. Studio gift, not for sale -->
+<article class="piece" data-cat="spark-photo done-photo featured" data-project="spark" id="spark-final">
+  <img src="images/spark-final.jpeg" alt="The finished Primary Design Co. woodburning on a round pine board: an interlocking geometric design of lens curves and diagonals inside a square frame, ringed by a thick scorched border" loading="lazy">
+  <div class="scorch"></div>
+  <div class="caption">
+    <span class="title">Primary Design Co. ⚡ — Finished</span><br>
+    <span style="font-size:0.78rem; font-style:italic; color:var(--ash);">For Alex at Primary Design Co. · Studio gift — not for sale</span>
+  </div>
+</article>
+
+<article class="piece" data-cat="spark-photo done-photo" data-project="spark" id="spark-hung">
+  <img src="images/spark-final-hung.jpeg" alt="The finished Primary Design Co. round standing in the studio beneath the Once upon a time woodburning, between two woodburning stations" loading="lazy">
+  <div class="scorch"></div>
+  <div class="caption">
+    <span class="title">Home in the studio, for one night 🔥</span><br>
+    <span style="font-size:0.78rem; font-style:italic; color:var(--ash);">For Alex at Primary Design Co. · Studio gift — not for sale</span>
+  </div>
+</article>
+
 <!-- WIP 11/10/26: Spark & Grain — studio gift, not for sale -->
 <article class="piece" data-cat="spark-photo" data-project="spark" id="spark">
   <img src="images/spark1.jpeg" alt="A blank round birch wood panel with a jute hanging cord, ready to be burned" loading="lazy">
@@ -1657,6 +1676,16 @@
   <div class="scorch"></div>
   <div class="caption">
     <span class="title">Line by line ⚡ — the design takes shape</span><br>
+    <span style="font-size:0.78rem; font-style:italic; color:var(--ash);">Spark &amp; Grain — for Alex at Primary Design Co. · Work in progress</span>
+  </div>
+</article>
+
+<!-- Progress 12/5/26: whole design burned, outer ring still in pencil -->
+<article class="piece" data-cat="spark-photo" data-project="spark" id="spark-burn3">
+  <img src="images/spark6-center-done.jpeg" alt="The geometric design fully burned in on the round, with the outer ring still a pencil outline" loading="lazy">
+  <div class="scorch"></div>
+  <div class="caption">
+    <span class="title">The whole design burned in — only the ring left</span><br>
     <span style="font-size:0.78rem; font-style:italic; color:var(--ash);">Spark &amp; Grain — for Alex at Primary Design Co. · Work in progress</span>
   </div>
 </article>
@@ -3008,7 +3037,7 @@
         const j = Math.floor(Math.random() * (i + 1));
         [best[i], best[j]] = [best[j], best[i]];
       }
-      best.forEach((p, i) => { p.style.order = (p.id === 'hush-final') ? -4 : (p.id === 'mementomori-final') ? -3 : (p.id === 'hamsa-final') ? -2 : (p.id === 'maddie-final') ? -1 : i; });
+      best.forEach((p, i) => { p.style.order = (p.id === 'spark-final') ? -5 : (p.id === 'hush-final') ? -4 : (p.id === 'mementomori-final') ? -3 : (p.id === 'hamsa-final') ? -2 : (p.id === 'maddie-final') ? -1 : i; });
     }
 
     if (filter === 'wip' || filter === 'done') {
@@ -3142,7 +3171,7 @@
 
 
   /* Customer links: emberandgrainstudios.com/#amen opens that project. #loko and #370z now land on Best Work (11/21/26) */
-  const projectLinks = { hush:'done', mementomori:'done', amen:'done', princess:'done', butterflykiss:'done', dev:'wip', muse:'wip', Muse:'wip', noevil:'done', nic:'wip', NIC:'wip', Nic:'wip', spark:'wip', maddie:'done', hamsa:'done', ofrenda:'done', babyforest:'done' };
+  const projectLinks = { hush:'done', mementomori:'done', amen:'done', princess:'done', butterflykiss:'done', dev:'wip', muse:'wip', Muse:'wip', noevil:'done', nic:'wip', NIC:'wip', Nic:'wip', spark:'done', maddie:'done', hamsa:'done', ofrenda:'done', babyforest:'done' };
   const projectIds   = { hush:'hush', mementomori:'mementomori', amen:'amen', princess:'princess', butterflykiss:'butterflykiss', dev:'dev', muse:'muse', Muse:'muse', noevil:'noevil', nic:'nic', NIC:'nic', Nic:'nic', spark:'spark', maddie:'maddie', hamsa:'hamsa', ofrenda:'dmg', babyforest:'LS' };
 
   if (projectLinks[startFilter]) {
@@ -3225,6 +3254,9 @@
     try { if (localStorage.getItem(key) === '1') return; } catch(e) {}
 
     const slides = [
+      { img:'images/spark-final-card.webp', alt:'The finished Primary Design Co. woodburning, a geometric design inside a scorched ring on a round board',
+        label:'🔥 Fresh off the burner', title:'Primary Design Co. ⚡', sub:'Finished! A studio gift for Alex.',
+        see:'See it', order:'Commission yours', tab:'done', project:'spark', target:'spark-final' },
       { img:'images/hush-final-card.webp', alt:"Hush Now, Child, a finished woodburning of a mother kissing her baby's head",
         label:'🔥 Fresh off the burner', title:'Hush Now, Child 🤍', sub:'Finished, and for sale!',
         see:'See it', order:'Request if interested', tab:'done', project:'hush', target:'hush-final' },
