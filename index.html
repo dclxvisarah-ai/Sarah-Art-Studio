@@ -827,7 +827,7 @@
 <button type="button" class="back-to-top" id="back-to-top" aria-label="Shiver — bring me home">🐶</button>
 
 <!-- FRESH OFF THE BURNER: to feature a new piece later, swap the img, title text, the "See her" target id, and change data-piece so everyone sees it again -->
-<aside class="fresh-card" id="fresh-card" data-piece="sparkdone-hushdone-mementomoridone-noevildone-hamsa-maddiedone-princess-amen-butterflykiss-dev" aria-label="Newest and upcoming pieces" hidden>
+<aside class="fresh-card" id="fresh-card" data-piece="finisheddone-sparkdone-hushdone-mementomoridone-noevildone-hamsa-maddiedone-princess-amen-butterflykiss-dev" aria-label="Newest and upcoming pieces" hidden>
   <button type="button" class="fresh-close" id="fresh-close" aria-label="Close">×</button>
   <img src="images/spark-final-card.webp" alt="The finished Primary Design Co. woodburning, a geometric design inside a scorched ring on a round board" id="fresh-img">
   <div>
@@ -1197,6 +1197,9 @@
     </article>
 
     <div class="wip-subtabs" id="wipSubtabs">
+  <button class="wip-subtab-btn" data-project="exhale">The Last Exhale 💀</button>
+  <button class="wip-subtab-btn" data-project="stillcenter">Still Center 🪷</button>
+  <button class="wip-subtab-btn" data-project="lance">Peace Out ✌️ for Lance</button>
   <button class="wip-subtab-btn" data-project="dev">For Dev 💛</button>
   <button class="wip-subtab-btn" data-project="muse">Coming soon: For Muse 💀</button>
       <button class="wip-subtab-btn" data-project="">✨ORDER YOUR ART TODAY!✨</button>
@@ -1204,6 +1207,7 @@
 
     <!-- COMPLETED PROJECTS: finished commissions, start-to-finish progression -->
     <div class="wip-subtabs" id="doneSubtabs">
+  <button class="wip-subtab-btn" data-project="finished">It Is Finished ✝️</button>
   <button class="wip-subtab-btn" data-project="spark">For Alex at Primary Design Co. ⚡</button>
   <button class="wip-subtab-btn" data-project="hush">Hush Now, Child 🤍</button>
   <button class="wip-subtab-btn" data-project="mementomori">Memento Mori 💀</button>
@@ -1388,6 +1392,67 @@
   </div>
 </article>
 
+<!-- WIP 12/12/26: new pieces -->
+<article class="piece" data-cat="exhale-photo" data-project="exhale" id="exhale">
+  <div style="position:relative;">
+    <img src="images/exhale1.jpeg" alt="A skull with its jaw dropped open, burned dark on a round board, surrounded by sweeping pencil lines of wind and smoke still waiting to be burned" loading="lazy">
+    <span class="available">$150.00</span>
+  </div>
+  <div class="scorch"></div>
+  <div class="caption">
+    <span class="title">The Last Exhale 💀 — skull burned, the wind is next</span><br>
+    <span style="font-size:0.8rem;">For sale when finished · $150 · <a href="#commission" style="color:var(--ember-2);">Request if interested →</a></span>
+  </div>
+</article>
+
+<article class="piece" data-cat="stillcenter-photo" data-project="stillcenter" id="stillcenter">
+  <div style="position:relative;">
+    <img src="images/stillcenter1.jpeg" alt="A seated meditating Buddha with a crown, filled with mandala patterns, drawn in blue on a round pine board, ready to burn" loading="lazy">
+    <span class="available">$125.00</span>
+  </div>
+  <div class="scorch"></div>
+  <div class="caption">
+    <span class="title">Still Center 🪷 — Step 1, drawn and ready to burn</span><br>
+    <span style="font-size:0.8rem;">For sale when finished · $125 · <a href="#commission" style="color:var(--ember-2);">Request if interested →</a></span>
+  </div>
+</article>
+
+<article class="piece" data-cat="lance-photo" data-project="lance" id="lance">
+  <img src="images/lance1.jpeg" alt="Bigfoot throwing a peace sign mid-stride, outlined in pencil on a bark-edged wood slice, ready to burn" loading="lazy">
+  <div class="scorch"></div>
+  <div class="caption">
+    <span class="title">Peace Out ✌️ — Step 1, outlined on the slice</span><br>
+    <span style="font-size:0.8rem;">Commission for Lance · Bigfoot on a live-edge round</span>
+  </div>
+</article>
+
+<article class="piece" data-cat="lance-photo" data-project="lance" id="lance-concept">
+  <img src="images/lance-concept.jpeg" alt="Concept: a fully burned, furry Bigfoot throwing a peace sign mid-stride across a wood slice" loading="lazy">
+  <div class="scorch"></div>
+  <div class="caption">
+    <span class="title">Peace Out ✌️ — the concept</span><br>
+    <span style="font-size:0.8rem;">Where this one is headed 🔥</span>
+  </div>
+</article>
+
+<article class="piece" data-cat="muse-photo" data-project="muse" id="muse-final">
+  <img src="images/muse4.jpeg" alt="For Muse — the line-illusion skull fully burned on a square board turned like a diamond, with a heart-shaped nose" loading="lazy">
+  <div class="scorch"></div>
+  <div class="caption">
+    <span class="title">For Muse 💀 — fully burned</span><br>
+    <span style="font-size:0.8rem;">The lines bend, the skull appears.</span>
+  </div>
+</article>
+
+<article class="piece" data-cat="muse-photo" data-project="muse" id="muse-closeup">
+  <img src="images/muse5.jpeg" alt="For Muse — close-up of the line-illusion skull, deep burned lines bending around the eye sockets and heart-shaped nose" loading="lazy">
+  <div class="scorch"></div>
+  <div class="caption">
+    <span class="title">For Muse 💀 — up close</span><br>
+    <span style="font-size:0.8rem;">Every line had to bend just right.</span>
+  </div>
+</article>
+
 <!-- WIP 11/27/26: For Muse — line-illusion skull, coming soon -->
 <article class="piece" data-cat="muse-photo" data-project="muse" id="muse">
   <img src="images/muse1.jpeg" alt="For Muse — a skull stencil made of bending vertical lines laid over a black board, ready to become a woodburning" loading="lazy">
@@ -1440,6 +1505,38 @@
   <div class="caption">
     <span class="title">For Dev — the stencil</span><br>
     <span style="font-size:0.8rem;">Next step: the design goes onto the board.</span>
+  </div>
+</article>
+
+<!-- COMPLETED 12/12/26: It Is Finished — drip-style crucifix on cedar, for sale -->
+<article class="piece" data-cat="finished-photo done-photo beliefs forsale featured" data-project="finished" id="finished-final">
+  <div style="position:relative;">
+    <img src="images/finished-final.jpeg" alt="It Is Finished — a finished woodburning of Jesus on the cross in a dripping, melting style, burned dark into a cedar board" loading="lazy">
+    <span class="available">$140.00</span>
+  </div>
+  <div class="scorch"></div>
+  <div class="caption">
+    <button class="cat" data-filter="beliefs">Sacred/Spirit/Symbol</button>
+    <span class="title">It Is Finished ✝️ — Finished</span><br>
+    <span style="font-size:0.8rem;">For sale · <a href="#commission" style="color:var(--ember-2);">Request if interested →</a></span>
+  </div>
+</article>
+
+<article class="piece" data-cat="finished-photo" data-project="finished" id="finished-burned">
+  <img src="images/finished2.jpeg" alt="It Is Finished — the drip crucifix fully burned on a cedar board, set on a workbench" loading="lazy">
+  <div class="scorch"></div>
+  <div class="caption">
+    <span class="title">It Is Finished ✝️ — burned in</span><br>
+    <span style="font-size:0.8rem;">The drips carry it all the way down.</span>
+  </div>
+</article>
+
+<article class="piece" data-cat="finished-photo" data-project="finished" id="finished-progress">
+  <img src="images/finished1.jpeg" alt="It Is Finished — half burned: the left side of the cross and figure burned dark, the right side still in pencil, with yellow paint along the body" loading="lazy">
+  <div class="scorch"></div>
+  <div class="caption">
+    <span class="title">It Is Finished ✝️ — halfway</span><br>
+    <span style="font-size:0.8rem;">Half burned, half pencil, a little gold.</span>
   </div>
 </article>
 
@@ -3154,8 +3251,8 @@
 
 
   /* Customer links: emberandgrainstudios.com/#amen opens that project. #loko and #370z now land on Best Work (11/21/26) */
-  const projectLinks = { hush:'done', mementomori:'done', amen:'done', princess:'done', butterflykiss:'done', dev:'wip', muse:'wip', Muse:'wip', noevil:'done', spark:'done', maddie:'done', hamsa:'done', ofrenda:'done', babyforest:'done' };
-  const projectIds   = { hush:'hush', mementomori:'mementomori', amen:'amen', princess:'princess', butterflykiss:'butterflykiss', dev:'dev', muse:'muse', Muse:'muse', noevil:'noevil', spark:'spark', maddie:'maddie', hamsa:'hamsa', ofrenda:'dmg', babyforest:'LS' };
+  const projectLinks = { finished:'done', exhale:'wip', stillcenter:'wip', lance:'wip', bigfoot:'wip', hush:'done', mementomori:'done', amen:'done', princess:'done', butterflykiss:'done', dev:'wip', muse:'wip', Muse:'wip', noevil:'done', spark:'done', maddie:'done', hamsa:'done', ofrenda:'done', babyforest:'done' };
+  const projectIds   = { finished:'finished', exhale:'exhale', stillcenter:'stillcenter', lance:'lance', bigfoot:'lance', hush:'hush', mementomori:'mementomori', amen:'amen', princess:'princess', butterflykiss:'butterflykiss', dev:'dev', muse:'muse', Muse:'muse', noevil:'noevil', spark:'spark', maddie:'maddie', hamsa:'hamsa', ofrenda:'dmg', babyforest:'LS' };
 
   if (projectLinks[startFilter]) {
 
@@ -3237,6 +3334,9 @@
     try { if (localStorage.getItem(key) === '1') return; } catch(e) {}
 
     const slides = [
+      { img:'images/finished-card.webp', alt:'It Is Finished, a finished drip-style woodburning of Jesus on the cross on cedar',
+        label:'🔥 Fresh off the burner', title:'It Is Finished ✝️', sub:'Finished, and for sale!',
+        see:'See it', order:'Request if interested', tab:'done', project:'finished', target:'finished-final' },
       { img:'images/spark-final-card.webp', alt:'The finished Primary Design Co. woodburning, a geometric design inside a scorched ring on a round board',
         label:'🔥 Fresh off the burner', title:'Primary Design Co. ⚡', sub:'Finished! A studio gift for Alex.',
         see:'See it', order:'Commission yours', tab:'done', project:'spark', target:'spark-final' },
