@@ -827,7 +827,7 @@
 <button type="button" class="back-to-top" id="back-to-top" aria-label="Shiver — bring me home">🐶</button>
 
 <!-- FRESH OFF THE BURNER: to feature a new piece later, swap the img, title text, the "See her" target id, and change data-piece so everyone sees it again -->
-<aside class="fresh-card" id="fresh-card" data-piece="sparkdone-hushdone-mementomoridone-nic3-noevildone-hamsa-maddiedone-princess-amen-butterflykiss-dev" aria-label="Newest and upcoming pieces" hidden>
+<aside class="fresh-card" id="fresh-card" data-piece="sparkdone-hushdone-mementomoridone-noevildone-hamsa-maddiedone-princess-amen-butterflykiss-dev" aria-label="Newest and upcoming pieces" hidden>
   <button type="button" class="fresh-close" id="fresh-close" aria-label="Close">×</button>
   <img src="images/spark-final-card.webp" alt="The finished Primary Design Co. woodburning, a geometric design inside a scorched ring on a round board" id="fresh-img">
   <div>
@@ -1199,7 +1199,6 @@
     <div class="wip-subtabs" id="wipSubtabs">
   <button class="wip-subtab-btn" data-project="dev">For Dev 💛</button>
   <button class="wip-subtab-btn" data-project="muse">Coming soon: For Muse 💀</button>
-  <button class="wip-subtab-btn" data-project="nic">Nic 🐺</button>
       <button class="wip-subtab-btn" data-project="">✨ORDER YOUR ART TODAY!✨</button>
 </div>
 
@@ -1430,6 +1429,17 @@
   <div class="caption">
     <span class="title">For Dev — the design</span><br>
     <span style="font-size:0.8rem;">Coming soon · Dev picked the picture and the words: Shy · Silly · Imaginative · Observant · Welcoming</span>
+  </div>
+</article>
+
+<!-- TEMPLATE — For Dev stencil (Sarah: make the stencil, snap a photo, then send it to Claude).
+     When the photo is in: swap the placeholder <div> below for
+     <img src="images/dev2.jpeg" alt="For Dev — the stencil on the board" loading="lazy"> -->
+<article class="piece" data-cat="dev-photo" data-project="dev" id="dev-stencil">
+  <div style="aspect-ratio:1/1; display:flex; align-items:center; justify-content:center; text-align:center; padding:1.5rem; border:2px dashed var(--ember-2); border-radius:6px; font-style:italic; opacity:0.85;">✏️ Stencil in the works…<br>photo coming soon 💛</div>
+  <div class="caption">
+    <span class="title">For Dev — the stencil</span><br>
+    <span style="font-size:0.8rem;">Next step: the design goes onto the board.</span>
   </div>
 </article>
 
@@ -1713,37 +1723,6 @@
   <div class="caption">
     <span class="title">370Z 🏎️ — Step 3, color's in</span><br>
     <span style="font-size:0.8rem;">Tires look sick. Tree was freehanded. Still to do: the headlight and some final details.</span>
-  </div>
-</article>
-
-<!-- Progress 11/25/26: burning has started. Newest item keeps id="nic" so the #nic link + corner card land on it -->
-<article class="piece studio-video" data-cat="studio nic-photo" data-project="nic" id="nic">
-  <video controls playsinline preload="metadata" width="100%" poster="images/nic-video-poster.jpg">
-    <source src="images/nic-video.mp4" type="video/mp4">
-  </video>
-  <div class="caption">
-    <span class="title">On the burner 🔥🐺 — for Nic / AlonelyWolfMedia</span><br>
-    <span style="font-size:0.8rem;">The burn has started. Lettering, the Mazda, the pines. The wolf's still waiting.</span>
-  </div>
-</article>
-
-<!-- Progress 11/23/26: full design pencilled onto the 15x15 board -->
-<article class="piece" data-cat="nic-photo" data-project="nic" id="nic-pencil">
-  <img src="images/nic2.jpeg" alt="Pencil drawing on a square wood board: a howling wolf in front of a full moon, stars, the AlonelyWolfMedia lettering, pine trees, and a Mazda 3 on rocky ground, ready to be burned" loading="lazy">
-  <div class="scorch"></div>
-  <div class="caption">
-    <span class="title">On the board 🐺🌕 — for Nic / AlonelyWolfMedia</span><br>
-    <span style="font-size:0.8rem;">Pencil is on wood. Every line traced from his logo. The burner's next.</span>
-  </div>
-</article>
-
-<!-- WIP 11/14/26: Nic (AlonelyWolfMedia) — wolf in the moon + his Mazda, 15x15 square. Approved concept -->
-<article class="piece" data-cat="nic-photo" data-project="nic" id="nic-concept">
-  <img src="images/nic1.jpeg" alt="Approved design concept: a howling wolf in front of a full moon with the AlonelyWolfMedia lettering, pine trees, and a black Mazda 3 with purple wheels on rocky ground, shown as a burn on a square wood board" loading="lazy">
-  <div class="scorch"></div>
-  <div class="caption">
-    <span class="title">The approved concept 🐺🌕 — for Nic / AlonelyWolfMedia</span><br>
-    <span style="font-size:0.8rem;">His wolf, his moon, his ride, on a 15×15 square.</span>
   </div>
 </article>
 
@@ -3175,8 +3154,8 @@
 
 
   /* Customer links: emberandgrainstudios.com/#amen opens that project. #loko and #370z now land on Best Work (11/21/26) */
-  const projectLinks = { hush:'done', mementomori:'done', amen:'done', princess:'done', butterflykiss:'done', dev:'wip', muse:'wip', Muse:'wip', noevil:'done', nic:'wip', NIC:'wip', Nic:'wip', spark:'done', maddie:'done', hamsa:'done', ofrenda:'done', babyforest:'done' };
-  const projectIds   = { hush:'hush', mementomori:'mementomori', amen:'amen', princess:'princess', butterflykiss:'butterflykiss', dev:'dev', muse:'muse', Muse:'muse', noevil:'noevil', nic:'nic', NIC:'nic', Nic:'nic', spark:'spark', maddie:'maddie', hamsa:'hamsa', ofrenda:'dmg', babyforest:'LS' };
+  const projectLinks = { hush:'done', mementomori:'done', amen:'done', princess:'done', butterflykiss:'done', dev:'wip', muse:'wip', Muse:'wip', noevil:'done', spark:'done', maddie:'done', hamsa:'done', ofrenda:'done', babyforest:'done' };
+  const projectIds   = { hush:'hush', mementomori:'mementomori', amen:'amen', princess:'princess', butterflykiss:'butterflykiss', dev:'dev', muse:'muse', Muse:'muse', noevil:'noevil', spark:'spark', maddie:'maddie', hamsa:'hamsa', ofrenda:'dmg', babyforest:'LS' };
 
   if (projectLinks[startFilter]) {
 
@@ -3267,9 +3246,6 @@
       { img:'images/mementomori-final-card.webp', alt:'Memento Mori, a finished woodburning of a skull with a burning cigarette surrounded by flames',
         label:'🔥 Fresh off the burner', title:'Memento Mori 💀', sub:'Finished, and for sale!',
         see:'See it', order:'Request if interested', tab:'done', project:'mementomori', target:'mementomori-final' },
-      { img:'images/nic-card.webp', alt:'A pencil drawing of a howling wolf, full moon and Mazda on a square wood board, ready to burn',
-        label:'🔥 On the burner now', title:'For Nic 🐺', sub:'The burn has started. Watch it come alive.',
-        see:'See it', order:'Commission yours', tab:'wip', project:'nic', target:'nic' },
       { img:'images/noevil-done-card.webp', alt:'Every Dot Was a Thought, a finished stippled woodburning of three cherubs: hear no, speak no, see no evil',
         label:'🔥 Fresh off the burner', title:'Every Dot Was a Thought', sub:'Hear no, speak no, see no evil. Available!',
         see:'See it', order:'Request if interested', tab:'done', project:'noevil', target:'noevil-final' },
